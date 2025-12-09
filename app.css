@@ -1,0 +1,114 @@
+:root {
+  --accent: #2a6ef7;
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6fb;
+  margin: 0;
+  color: #222;
+}
+.container {
+  max-width: 980px;
+  margin: 30px auto;
+  padding: 20px;
+}
+h1 {
+  text-align: center;
+  margin-bottom: 18px;
+}
+.search-bar {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+.search-bar input {
+  width: 60%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+.search-bar button {
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: none;
+  background: var(--accent);
+  color: white;
+  cursor: pointer;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill,minmax(160px,1fr));
+  gap: 16px;
+}
+.movie-card {
+  background: white;
+  border-radius: 8px;
+  padding: 10px;
+  cursor: pointer;
+  box-shadow: 0 6px 14px rgba(30,30,30,0.06);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.poster {
+  width: 130px;
+  height: 195px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+.movie-info {
+  text-align: center;
+  margin-top: 8px;
+}
+.info, .error { text-align:center; margin: 12px 0; }
+.error { color: darkred; }
+
+.pagination {
+  margin-top: 18px;
+  display:flex;
+  justify-content:center;
+  gap:12px;
+  align-items:center;
+}
+
+/* Modal */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  z-index: 50;
+}
+.modal {
+  background: white;
+  width: 90%;
+  max-width: 900px;
+  border-radius: 8px;
+  padding: 18px;
+  position: relative;
+  max-height: 90vh;
+  overflow: auto;
+}
+.close-btn {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+.details {
+  display:flex;
+  gap: 16px;
+}
+.details-poster {
+  width: 200px;
+  height: auto;
+  border-radius: 6px;
+  object-fit: cover;
+}
+.details-info { flex:1; }
